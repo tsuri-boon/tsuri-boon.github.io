@@ -383,7 +383,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 function build(cfg, kind) {
   const tpl = read('lure-zukan.html');
-  const url = `https://tsuri-boon.github.io/${cfg.page}`;
+  const url = `https://tsuriboon.com/${cfg.page}`;
   const pageTitle = kind === 'rod'
     ? `${cfg.title}｜ターゲット・長さ・ルアー重量・継数からロッドを探せる!!パックロッドも｜tsuri-boon`
     : `${cfg.title}｜ウェア・タモ・収納・フックなど釣り道具を探せる!!随時更新中。｜tsuri-boon`;

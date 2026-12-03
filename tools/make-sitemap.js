@@ -10,7 +10,7 @@ const path = require('path');
 const { execSync } = require('child_process');
 
 const ROOT = path.resolve(__dirname, '..');
-const BASE = 'https://tsuri-boon.github.io/';
+const BASE = 'https://tsuriboon.com/';
 const EXCLUDE = new Set([
   'testindnx.html',              // テスト用ページ
   'top-test.html',               // トップページのデザイン案（テスト用）
@@ -173,7 +173,9 @@ const html = `<!DOCTYPE html>
   <meta name="description" content="${desc}">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="${BASE}sitemap.html">
-  <link rel="icon" href="./image/tsuriboon_favicon.png" type="image/png">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/image/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/image/apple-touch-icon.png">
   <meta property="og:title" content="サイトマップ｜tsuri-boon">
   <meta property="og:description" content="${desc}">
   <meta property="og:type" content="website">
@@ -245,7 +247,7 @@ console.log(`sitemap.html を作成しました（${pages.length} ページ）`)
 // 画像のチェック：サムネ（og:image・twitter:image・構造化データの image）と本文の画像で、ファイルが無いものを知らせる
 // （コメントの中の画像は、プレースホルダーなので数えない）
 {
-  const B = 'https://tsuri-boon.github.io/image/';
+  const B = 'https://tsuriboon.com/image/';
   const has = p => fs.existsSync(path.join(ROOT, 'image', decodeURIComponent(p)));
   const report = [];
   for (const rel of pages) {

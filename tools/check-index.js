@@ -13,7 +13,7 @@ const path = require('path');
 const crypto = require('crypto');
 
 const ROOT = path.resolve(__dirname, '..');
-const SITE = process.argv.includes('--site') ? process.argv[process.argv.indexOf('--site') + 1] : 'https://tsuri-boon.github.io/';
+const SITE = process.argv.includes('--site') ? process.argv[process.argv.indexOf('--site') + 1] : 'sc-domain:tsuriboon.com';
 const arg = name => { const i = process.argv.indexOf(name); return i > 0 ? process.argv[i + 1] : null; };
 const KEY = arg('--key') || process.env.GSC_KEY;
 const OUT = arg('--out');
@@ -84,7 +84,7 @@ async function inspect(tok, url) {
       if (line.startsWith('@')) d = line.slice(1);
       else if (line && !born[line]) born[line] = d; // 新しい順に読むので、消して足し直したファイルは最新の追加日になる
     }
-    const fileOf = u => (u.replace(SITE, '') || 'index.html').replace(/\/$/, '/index.html');
+    const fileOf = u => (u.replace(/^https:\/\/[^/]+\//, '') || 'index.html').replace(/\/$/, '/index.html');
     urls.sort((a, b) => (born[fileOf(b)] || '').localeCompare(born[fileOf(a)] || ''));
   }
   if (arg('--limit')) urls = urls.slice(0, Number(arg('--limit')));

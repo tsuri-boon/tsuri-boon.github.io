@@ -28,7 +28,7 @@ const CRUMB_START = '<!-- パンくず start -->';
 const CRUMB_END = '<!-- パンくず end -->';
 const LD_START = '<!-- パンくず構造化データ start -->';
 const LD_END = '<!-- パンくず構造化データ end -->';
-const BASE = 'https://tsuri-boon.github.io/';
+const BASE = 'https://tsuriboon.com/';
 
 // ルアー記事の魚種（図鑑の data-category）と、メーカー記事
 const read = rel => fs.readFileSync(path.join(ROOT, rel), 'utf8');

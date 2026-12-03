@@ -6,22 +6,24 @@
 <meta name="robots" content="index, follow, max-image-preview:large">
 <title>あなたの魚はいくら？釣果値段換算ツール｜tsuri-boon</title>
 <meta name="description" content="釣った魚の魚種とサイズを入れるだけで、お店で買うといくらになるかがすぐ分かる釣果値段換算ツール。アジ・サバ・ブリ・カンパチ・ヒラマサ・サワラ・真鯛・アマダイ・クロダイ・スズキ・イサキ・石鯛・ヒラメ・マゴチ・カマス・タチウオ・キス・カワハギ・カサゴ・メバル・キジハタ・アイナメ・アオリイカ・ヤリイカ・タコの25魚種に対応。東京都中央卸売市場の2025年の取引データから算出。">
-<link rel="canonical" href="https://tsuri-boon.github.io/chouka-price.html">
-<link rel="icon" href="image/tsuriboon_favicon.png" type="image/png">
+<link rel="canonical" href="https://tsuriboon.com/chouka-price.html">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/image/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/image/apple-touch-icon.png">
 <!-- OGP（Xなどで共有した時のカード表示） -->
 <meta property="og:title" content="あなたの魚はいくら？釣果値段換算ツール｜tsuri-boon">
 <meta property="og:description" content="釣った魚の魚種とサイズを入れるだけで、お店で買うといくらになるかがすぐ分かる。25魚種対応・東京都中央卸売市場の2025年の取引データから算出。">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="tsuri-boon">
-<meta property="og:url" content="https://tsuri-boon.github.io/chouka-price.html">
+<meta property="og:url" content="https://tsuriboon.com/chouka-price.html">
 <!-- 画像：共有カード用の画像（横長 1200×630 推奨）を用意したら image/chouka-price.jpg に差し替え、twitter:card を summary_large_image にする -->
-<meta property="og:image" content="https://tsuri-boon.github.io/image/chouka-price-card.jpg">
+<meta property="og:image" content="https://tsuriboon.com/image/chouka-price-card.jpg">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="あなたの魚はいくら？釣果値段換算ツール｜tsuri-boon">
 <meta name="twitter:description" content="釣った魚の魚種とサイズを入れるだけで、お店で買うといくらになるかがすぐ分かる。25魚種対応。">
-<meta name="twitter:image" content="https://tsuri-boon.github.io/image/chouka-price-card.jpg">
+<meta name="twitter:image" content="https://tsuriboon.com/image/chouka-price-card.jpg">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"あなたの魚はいくら？釣果値段換算ツール","url":"https://tsuri-boon.github.io/chouka-price.html","description":"釣った魚の魚種とサイズから、お店で買うといくらになるかの目安を計算するツール。","applicationCategory":"UtilitiesApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"publisher":{"@type":"Organization","name":"tsuri-boon"}}
+{"@context":"https://schema.org","@type":"WebApplication","name":"あなたの魚はいくら？釣果値段換算ツール","url":"https://tsuriboon.com/chouka-price.html","description":"釣った魚の魚種とサイズから、お店で買うといくらになるかの目安を計算するツール。","applicationCategory":"UtilitiesApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"publisher":{"@type":"Organization","name":"tsuri-boon"}}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -483,7 +485,7 @@ $('nDown').onclick=()=>{if(N>1){N--;render();}};
 $('nUp').onclick=()=>{if(N<999){N++;render();}};
 
 // ---- Xでシェア：表示中の結果を画像にして、URL・ハッシュタグ付きで共有する ----
-const SHARE_URL='https://tsuri-boon.github.io/chouka-price.html';
+const SHARE_URL='https://tsuriboon.com/chouka-price.html';
 const SHARE_TAGS=[['釣果','釣った魚の値段'],['tsuriboon','ツリブーン']];
 function shareText(){
   const r=calc(),tags=SHARE_TAGS.map(l=>l.map(t=>'#'+t).join(' ')).join('\n');
@@ -509,7 +511,7 @@ async function drawShare(){
   c.font=`700 30px ${FT}`;c.fillStyle=sub;c.fillText(ws,84,462);
   c.font=`700 24px ${FT}`;c.fillText(`${M}月・東京都中央卸売市場の2025年データから算出`,84,512);
   c.textAlign='center';c.font=`150px ${FT}`;c.textBaseline='middle';c.fillText('🐟',920,290);
-  c.textAlign='right';c.textBaseline='alphabetic';c.font=`800 26px ${FT}`;c.fillStyle=ink;c.fillText('tsuri-boon.github.io/chouka-price.html',1116,540);
+  c.textAlign='right';c.textBaseline='alphabetic';c.font=`800 26px ${FT}`;c.fillStyle=ink;c.fillText('tsuriboon.com/chouka-price.html',1116,540);
   return cv;
 }
 // 画像付きで共有できるスマホかどうか（mukoindex.html と同じ判定）

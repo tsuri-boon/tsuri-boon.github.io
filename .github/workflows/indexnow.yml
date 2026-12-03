@@ -19,9 +19,9 @@ on:
   workflow_dispatch:
     inputs:
       url:
-        description: '通知する URL（1件。例：https://tsuri-boon.github.io/）'
+        description: '通知する URL（1件。例：https://tsuriboon.com/）'
         required: true
-        default: 'https://tsuri-boon.github.io/'
+        default: 'https://tsuriboon.com/'
       dry_run:
         description: '送信せずに対象だけ確認する'
         type: boolean

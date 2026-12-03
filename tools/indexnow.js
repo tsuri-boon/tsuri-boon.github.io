@@ -2,7 +2,7 @@
 //   使い方：
 //     node tools/indexnow.js --from <前回のコミット> --to <今回のコミット> [--dry-run] [--max 500]
 //       → 2つのコミットの差分から、追加・更新・削除された公開 HTML を通知する
-//     node tools/indexnow.js --url https://tsuri-boon.github.io/ [--dry-run]
+//     node tools/indexnow.js --url https://tsuriboon.com/ [--dry-run]
 //       → 指定した URL だけ通知する（初回テスト・手動の再通知用。--url は複数指定可）
 //     node tools/indexnow.js --wait-pages --from auto --to <コミット>
 //       → GitHub Actions 用。そのコミットの「pages build and deployment」が成功するまで待ち（最大15分）、
@@ -19,7 +19,7 @@ const path = require('path');
 const { execFileSync } = require('child_process');
 
 const ROOT = path.resolve(__dirname, '..');
-const SITE = 'https://tsuri-boon.github.io';
+const SITE = 'https://tsuriboon.com';
 const HOST = new URL(SITE).host;
 const ENDPOINT = process.env.INDEXNOW_ENDPOINT || 'https://api.indexnow.org/indexnow';
 const BATCH = 10000; // IndexNow 公式の1リクエストあたりの上限

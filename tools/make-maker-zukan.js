@@ -199,22 +199,24 @@ const html = `<!DOCTYPE html>
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="author" content="こすけ">
   <meta name="application-name" content="tsuri-boon">
-  <link rel="canonical" href="https://tsuri-boon.github.io/maker-zukan.html">
+  <link rel="canonical" href="https://tsuriboon.com/maker-zukan.html">
 
-  <link rel="icon" href="./image/tsuriboon_favicon.png" type="image/png">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/image/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/image/apple-touch-icon.png">
 
   <meta property="og:title" content="${TITLE}">
   <meta property="og:description" content="${DESC}">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="tsuri-boon">
-  <meta property="og:url" content="https://tsuri-boon.github.io/maker-zukan.html">
-  <meta property="og:image" content="https://tsuri-boon.github.io/image/tsuriboon_logo7.png">
+  <meta property="og:url" content="https://tsuriboon.com/maker-zukan.html">
+  <meta property="og:image" content="https://tsuriboon.com/image/tsuriboon_logo7.png">
   <meta property="og:locale" content="ja_JP">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="メーカー図鑑｜tsuri-boon">
   <meta name="twitter:description" content="${DESC}">
-  <meta name="twitter:image" content="https://tsuri-boon.github.io/image/tsuriboon_logo7.png">
+  <meta name="twitter:image" content="https://tsuriboon.com/image/tsuriboon_logo7.png">
 
   <script type="application/ld+json">
   {
@@ -222,7 +224,7 @@ const html = `<!DOCTYPE html>
     "@type": "CollectionPage",
     "name": "メーカー図鑑",
     "description": "${DESC}",
-    "url": "https://tsuri-boon.github.io/maker-zukan.html",
+    "url": "https://tsuriboon.com/maker-zukan.html",
     "publisher": {
       "@type": "Organization",
       "name": "tsuri-boon"
