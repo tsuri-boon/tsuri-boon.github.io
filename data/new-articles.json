@@ -1,5 +1,21 @@
 [
  {
+  "file": "evolidge",
+  "name": "エヴォリッジ ベーシックモデル",
+  "copy": "がまかつのエギ｜特徴・使い方・シリーズ比較",
+  "img": "evolidge.jpg",
+  "date": "2026-12-03",
+  "genre": "ルアー"
+ },
+ {
+  "file": "evolidgedeadfall",
+  "name": "エヴォリッジ デッドフォール",
+  "copy": "がまかつのエギ｜特徴・使い方・シリーズ比較",
+  "img": "evolidgedeadfall.jpg",
+  "date": "2026-12-03",
+  "genre": "ルアー"
+ },
+ {
   "file": "vertice140f",
   "name": "ショアラインシャイナーZ バーティスR 140F",
   "copy": "ダイワのフローティングミノー｜特徴・使い方・シリーズ比較",
@@ -52,22 +68,6 @@
   "name": "ガンシップ45HF",
   "copy": "スミスのメバル用ミノー｜特徴・使い方・シリーズ比較",
   "img": "gunship45hf.png",
-  "date": "2026-11-28",
-  "genre": "ルアー"
- },
- {
-  "file": "gunship45ss",
-  "name": "ガンシップ45SS",
-  "copy": "スミスのメバル用ミノー｜特徴・使い方・シリーズ比較",
-  "img": "gunship45ss.jpg",
-  "date": "2026-11-28",
-  "genre": "ルアー"
- },
- {
-  "file": "hardcorelgsinkingpencil50",
-  "name": "ハードコア LG シンキングペンシル50",
-  "copy": "DUELのライトゲーム用シンペン｜特徴・使い方・似ているルアー比較",
-  "img": "hardcorelgsinkingpencil50.jpg",
   "date": "2026-11-28",
   "genre": "ルアー"
  },
