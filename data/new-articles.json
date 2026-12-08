@@ -1,5 +1,53 @@
 [
  {
+  "file": "buzzwalker60",
+  "name": "バズウォーカー60",
+  "copy": "アピアのポッパー｜特徴・使い方・似ているルアー比較",
+  "img": "tsuriboon_logo7.png",
+  "date": "2026-12-08",
+  "genre": "ルアー"
+ },
+ {
+  "file": "exthreadpe",
+  "name": "エクスレッドPE",
+  "copy": "東レのPEライン｜特徴・使い方・似ているアイテム比較",
+  "img": "exthreadpe.png",
+  "date": "2026-12-08",
+  "genre": "アクセサリー"
+ },
+ {
+  "file": "leslie50hf",
+  "name": "レスリー50HF",
+  "copy": "ロデオクラフトのクランクベイト｜特徴・使い方・似ているルアー比較",
+  "img": "tsuriboon_logo7.png",
+  "date": "2026-12-08",
+  "genre": "ルアー"
+ },
+ {
+  "file": "piqueros811ml",
+  "name": "海太郎 ピケロス PRS-811ML",
+  "copy": "issei（一誠）のショアジギングロッド｜特徴・スペック",
+  "img": "piqueros811ml.jpg",
+  "date": "2026-12-08",
+  "genre": "ロッド"
+ },
+ {
+  "file": "satoujig",
+  "name": "佐藤ジグ",
+  "copy": "エバーグリーンのメタルジグ｜特徴・使い方・シリーズ比較",
+  "img": "satoujig.jpg",
+  "date": "2026-12-08",
+  "genre": "ルアー"
+ },
+ {
+  "file": "yoihimeten2",
+  "name": "ラグゼ 宵姫 天弐",
+  "copy": "がまかつのアジングロッド｜特徴・スペック・シリーズ比較",
+  "img": "yoihimeten2.jpg",
+  "date": "2026-12-08",
+  "genre": "ロッド"
+ },
+ {
   "file": "bta70",
   "name": "B-太 70",
   "copy": "アイマのシンキングシャッド｜特徴・使い方・似ているルアー比較",
@@ -21,54 +69,6 @@
   "copy": "メガバスのフローティングミノー｜特徴・使い方・似ているルアー比較",
   "img": "onetenlbosw.jpg",
   "date": "2026-12-06",
-  "genre": "ルアー"
- },
- {
-  "file": "tideminnowspecter135ssr",
-  "name": "タイドミノー スペクター135SSR",
-  "copy": "DUOのシャローミノー｜特徴・使い方・似ているルアー比較",
-  "img": "tideminnowspecter135ssr.jpg",
-  "date": "2026-12-06",
-  "genre": "ルアー"
- },
- {
-  "file": "brouge190",
-  "name": "ブルージュ190",
-  "copy": "ヒフミクリエイティングのビッグベイト｜特徴・使い方・シリーズ比較",
-  "img": "brouge190.png",
-  "date": "2026-12-05",
-  "genre": "ルアー"
- },
- {
-  "file": "davinci190",
-  "name": "ダヴィンチ190",
-  "copy": "エレメンツのジョイントスイムベイト｜特徴・使い方・シリーズ比較",
-  "img": "davinci190.jpg",
-  "date": "2026-12-05",
-  "genre": "ルアー"
- },
- {
-  "file": "dowzswimmer180sf",
-  "name": "ダウズスイマー180SF",
-  "copy": "ジャッカルのビッグベイト｜特徴・使い方・シリーズ比較",
-  "img": "dowzswimmer180sf.png",
-  "date": "2026-12-05",
-  "genre": "ルアー"
- },
- {
-  "file": "chimerashrimp",
-  "name": "キメラシュリンプ",
-  "copy": "ベイトブレスのワーム｜特徴・使い方・シリーズ比較",
-  "img": "chimerashrimp.jpg",
-  "date": "2026-12-05",
-  "genre": "ルアー"
- },
- {
-  "file": "anolu200f",
-  "name": "アノール200F",
-  "copy": "ヒフミクリエイティングのビッグベイト｜特徴・使い方・シリーズ比較",
-  "img": "anolu200f.png",
-  "date": "2026-12-05",
   "genre": "ルアー"
  },
  {
@@ -101,30 +101,6 @@
   "copy": "DODのコンパクトロッドセット｜特徴・スペック",
   "img": "kossorirodset.png",
   "date": "2026-11-25",
-  "genre": "ロッド"
- },
- {
-  "file": "pescissorsmagnum",
-  "name": "ピースパッ！シザース MAGNUM",
-  "copy": "バリバスのPEシザース｜特徴・使い方・似ているアイテム比較",
-  "img": "pescissorsmagnum.jpg",
-  "date": "2026-11-25",
-  "genre": "アクセサリー"
- },
- {
-  "file": "supermultistickmx",
-  "name": "スーパーマルチスティック MX",
-  "copy": "ダイワのマルチロッド｜特徴・スペック",
-  "img": "supermultistickmx.jpg",
-  "date": "2026-11-25",
-  "genre": "ロッド"
- },
- {
-  "file": "backpacker",
-  "name": "バックパッカー",
-  "copy": "メジャークラフトのパックロッド（マルチピース）｜特徴・スペック",
-  "img": "backpacker.jpg",
-  "date": "2026-11-24",
   "genre": "ロッド"
  },
  {
