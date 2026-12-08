@@ -1,5 +1,13 @@
 [
  {
+  "file": "konoflat160f",
+  "name": "ラフトレイル コノフラット160F",
+  "copy": "DUOのビッグベイト｜特徴・使い方・シリーズ比較",
+  "img": "konoflat160f.jpg",
+  "date": "2026-12-09",
+  "genre": "ルアー"
+ },
+ {
   "file": "buzzwalker60",
   "name": "バズウォーカー60",
   "copy": "アピアのポッパー｜特徴・使い方・似ているルアー比較",
@@ -19,7 +27,7 @@
   "file": "leslie50hf",
   "name": "レスリー50HF",
   "copy": "ロデオクラフトのクランクベイト｜特徴・使い方・似ているルアー比較",
-  "img": "tsuriboon_logo7.png",
+  "img": "leslie50hf.jpg",
   "date": "2026-12-08",
   "genre": "ルアー"
  },
@@ -60,14 +68,6 @@
   "name": "モアザン ソラリア70F",
   "copy": "ダイワのフローティングミノー｜特徴・使い方・シリーズ比較",
   "img": "solaria70f.jpg",
-  "date": "2026-12-06",
-  "genre": "ルアー"
- },
- {
-  "file": "onetenlbosw",
-  "name": "ワンテンLBO SW",
-  "copy": "メガバスのフローティングミノー｜特徴・使い方・似ているルアー比較",
-  "img": "onetenlbosw.jpg",
   "date": "2026-12-06",
   "genre": "ルアー"
  },
