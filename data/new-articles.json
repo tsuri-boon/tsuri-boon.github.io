@@ -1,5 +1,21 @@
 [
  {
+  "file": "rikushikianchovymissile",
+  "name": "陸式アンチョビミサイル",
+  "copy": "ジャッカルのタチウオ用ルアー｜特徴・使い方・シリーズ比較",
+  "img": "rikushikianchovymissile.jpg",
+  "date": "2026-12-10",
+  "genre": "ルアー"
+ },
+ {
+  "file": "rushdive",
+  "name": "グランバイツ ラッシュダイブ",
+  "copy": "パームスのダイビングペンシル｜特徴・使い方・シリーズ比較",
+  "img": "rushdive.jpg",
+  "date": "2026-12-10",
+  "genre": "ルアー"
+ },
+ {
   "file": "bottomslow",
   "name": "ボトムスロー",
   "copy": "スミスのメタルジグ｜特徴・使い方・シリーズ比較",
@@ -53,22 +69,6 @@
   "copy": "タックルハウスのシンキングペンシル｜特徴・使い方・シリーズ比較",
   "img": "rollingbait66.jpg",
   "date": "2026-12-10",
-  "genre": "ルアー"
- },
- {
-  "file": "tobyarea",
-  "name": "トビーエリア",
-  "copy": "アブガルシアのスプーン｜特徴・使い方・似ているルアー比較",
-  "img": "tsuriboon_logo7.png",
-  "date": "2026-12-10",
-  "genre": "ルアー"
- },
- {
-  "file": "konoflat160f",
-  "name": "ラフトレイル コノフラット160F",
-  "copy": "DUOのビッグベイト｜特徴・使い方・シリーズ比較",
-  "img": "konoflat160f.jpg",
-  "date": "2026-12-09",
   "genre": "ルアー"
  },
  {
