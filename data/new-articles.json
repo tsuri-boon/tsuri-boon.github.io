@@ -1,18 +1,74 @@
 [
  {
+  "file": "bottomslow",
+  "name": "ボトムスロー",
+  "copy": "スミスのメタルジグ｜特徴・使い方・シリーズ比較",
+  "img": "bottomslow.png",
+  "date": "2026-12-10",
+  "genre": "ルアー"
+ },
+ {
+  "file": "cbnagamasa",
+  "name": "CB.ナガマサ",
+  "copy": "スミスのメタルジグ｜特徴・使い方・シリーズ比較",
+  "img": "cbnagamasa.jpg",
+  "date": "2026-12-10",
+  "genre": "ルアー"
+ },
+ {
+  "file": "cocon68slight",
+  "name": "ココン68Sライト",
+  "copy": "GOTO9のシンキングペンシル｜特徴・使い方・シリーズ比較",
+  "img": "cocon68slight.jpg",
+  "date": "2026-12-10",
+  "genre": "ルアー"
+ },
+ {
+  "file": "essnal",
+  "name": "エスナル",
+  "copy": "ブルーブルーのメタルジグ｜特徴・使い方・シリーズ比較",
+  "img": "essnal.jpg",
+  "date": "2026-12-10",
+  "genre": "ルアー"
+ },
+ {
+  "file": "honeytrap70skarutora",
+  "name": "ハニートラップ70S カルトラ",
+  "copy": "imaのシンキングペンシル｜特徴・使い方・シリーズ比較",
+  "img": "honeytrap70skarutora.png",
+  "date": "2026-12-10",
+  "genre": "ルアー"
+ },
+ {
+  "file": "metaldragon",
+  "name": "メタルドラゴン",
+  "copy": "メジャークラフトのメタルジグ｜特徴・使い方・シリーズ比較",
+  "img": "metaldragon.png",
+  "date": "2026-12-10",
+  "genre": "ルアー"
+ },
+ {
+  "file": "rollingbait66",
+  "name": "ローリングベイト66",
+  "copy": "タックルハウスのシンキングペンシル｜特徴・使い方・シリーズ比較",
+  "img": "rollingbait66.jpg",
+  "date": "2026-12-10",
+  "genre": "ルアー"
+ },
+ {
+  "file": "tobyarea",
+  "name": "トビーエリア",
+  "copy": "アブガルシアのスプーン｜特徴・使い方・似ているルアー比較",
+  "img": "tsuriboon_logo7.png",
+  "date": "2026-12-10",
+  "genre": "ルアー"
+ },
+ {
   "file": "konoflat160f",
   "name": "ラフトレイル コノフラット160F",
   "copy": "DUOのビッグベイト｜特徴・使い方・シリーズ比較",
   "img": "konoflat160f.jpg",
   "date": "2026-12-09",
-  "genre": "ルアー"
- },
- {
-  "file": "buzzwalker60",
-  "name": "バズウォーカー60",
-  "copy": "アピアのポッパー｜特徴・使い方・似ているルアー比較",
-  "img": "tsuriboon_logo7.png",
-  "date": "2026-12-08",
   "genre": "ルアー"
  },
  {
@@ -24,14 +80,6 @@
   "genre": "アクセサリー"
  },
  {
-  "file": "leslie50hf",
-  "name": "レスリー50HF",
-  "copy": "ロデオクラフトのクランクベイト｜特徴・使い方・似ているルアー比較",
-  "img": "leslie50hf.jpg",
-  "date": "2026-12-08",
-  "genre": "ルアー"
- },
- {
   "file": "piqueros811ml",
   "name": "海太郎 ピケロス PRS-811ML",
   "copy": "issei（一誠）のショアジギングロッド｜特徴・スペック",
@@ -40,36 +88,12 @@
   "genre": "ロッド"
  },
  {
-  "file": "satoujig",
-  "name": "佐藤ジグ",
-  "copy": "エバーグリーンのメタルジグ｜特徴・使い方・シリーズ比較",
-  "img": "satoujig.jpg",
-  "date": "2026-12-08",
-  "genre": "ルアー"
- },
- {
   "file": "yoihimeten2",
   "name": "ラグゼ 宵姫 天弐",
   "copy": "がまかつのアジングロッド｜特徴・スペック・シリーズ比較",
   "img": "yoihimeten2.jpg",
   "date": "2026-12-08",
   "genre": "ロッド"
- },
- {
-  "file": "bta70",
-  "name": "B-太 70",
-  "copy": "アイマのシンキングシャッド｜特徴・使い方・似ているルアー比較",
-  "img": "bta70.png",
-  "date": "2026-12-06",
-  "genre": "ルアー"
- },
- {
-  "file": "solaria70f",
-  "name": "モアザン ソラリア70F",
-  "copy": "ダイワのフローティングミノー｜特徴・使い方・シリーズ比較",
-  "img": "solaria70f.jpg",
-  "date": "2026-12-06",
-  "genre": "ルアー"
  },
  {
   "file": "gl7005",
