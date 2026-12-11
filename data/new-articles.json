@@ -1,75 +1,83 @@
 [
  {
+  "file": "emeraldas-dropperegi",
+  "name": "エメラルダス ドロッパーエギ",
+  "copy": "ダイワのイカメタル用エギ｜特徴・使い方・シリーズ比較",
+  "img": "emeraldas-dropperegi.jpg",
+  "date": "2026-12-11",
+  "genre": "ルアー"
+ },
+ {
+  "file": "emeraldas-droppersoft",
+  "name": "エメラルダス ドロッパーソフト",
+  "copy": "ダイワのイカメタル用ドロッパー｜特徴・使い方・似ているルアー比較",
+  "img": "emeraldas-droppersoft.jpg",
+  "date": "2026-12-11",
+  "genre": "ルアー"
+ },
+ {
+  "file": "emeraldas-ikametaldropperjoint",
+  "name": "エメラルダス イカメタルドロッパー ジョイント",
+  "copy": "ダイワのイカメタル用エギ｜特徴・使い方・シリーズ比較",
+  "img": "emeraldas-ikametaldropperjoint.jpg",
+  "date": "2026-12-11",
+  "genre": "ルアー"
+ },
+ {
+  "file": "emeraldas-metalsutte",
+  "name": "エメラルダス メタルスッテ",
+  "copy": "ダイワのイカメタル用スッテ｜特徴・使い方・シリーズ比較",
+  "img": "emeraldas-metalsutte.jpg",
+  "date": "2026-12-11",
+  "genre": "ルアー"
+ },
+ {
+  "file": "emeraldas-omorigegi",
+  "name": "エメラルダス オモリグエギ",
+  "copy": "ダイワのオモリグ専用エギ｜特徴・使い方・シリーズ比較",
+  "img": "emeraldas-omorigegi.jpg",
+  "date": "2026-12-11",
+  "genre": "ルアー"
+ },
+ {
+  "file": "lanza90f",
+  "name": "エクスセンス ランザ90F ジェットブースト",
+  "copy": "シマノのバチ抜け用フローティングペンシル｜特徴・使い方・シリーズ比較",
+  "img": "tsuriboon_logo7.png",
+  "date": "2026-12-11",
+  "genre": "ルアー"
+ },
+ {
+  "file": "littledinerpowale",
+  "name": "リトルダイナー ポワレ",
+  "copy": "パームスのエリアトラウト用トップウォーター｜特徴・使い方・似ているルアー比較",
+  "img": "littledinerpowale.jpg",
+  "date": "2026-12-11",
+  "genre": "ルアー"
+ },
+ {
+  "file": "silvercreekminnow",
+  "name": "シルバークリーク ミノー",
+  "copy": "ダイワのトラウトミノー｜特徴・使い方・シリーズ比較",
+  "img": "silvercreekminnow.jpg",
+  "date": "2026-12-11",
+  "genre": "ルアー"
+ },
+ {
+  "file": "switchhitterslim",
+  "name": "モアザン スイッチヒッタースリム",
+  "copy": "ダイワのシンキングペンシル｜特徴・使い方・シリーズ比較",
+  "img": "switchhitterslim.jpg",
+  "date": "2026-12-11",
+  "genre": "ルアー"
+ },
+ {
   "file": "2027-new-lure",
   "name": "2027年新作ルアーまとめ",
   "copy": "新作ルアーまとめ メーカー別一覧（随時更新）",
   "img": "switchhitterslim.jpg",
   "date": "2026-12-11",
   "genre": "その他"
- },
- {
-  "file": "monsterslider160f",
-  "name": "モアザン モンスタースライダー160F",
-  "copy": "ダイワのビッグペンシル｜特徴・使い方・シリーズ比較",
-  "img": "monsterslider160f.jpg",
-  "date": "2026-12-11",
-  "genre": "ルアー"
- },
- {
-  "file": "ukbigbait160f",
-  "name": "UKビッグベイト160F",
-  "copy": "マルジンのダイビングペンシル｜特徴・使い方・似ているルアー比較",
-  "img": "ukbigbait160f.jpg",
-  "date": "2026-12-11",
-  "genre": "ルアー"
- },
- {
-  "file": "ailemagnettgdarter",
-  "name": "アイルマグネットTGダーター",
-  "copy": "デュエルのダーター｜特徴・使い方・シリーズ比較",
-  "img": "ailemagnettgdarter.jpg",
-  "date": "2026-12-10",
-  "genre": "ルアー"
- },
- {
-  "file": "ninjari",
-  "name": "ニンジャリ",
-  "copy": "ブルーブルーのワインド用ワーム・ジグヘッド｜特徴・使い方・シリーズ比較",
-  "img": "ninjari.jpg",
-  "date": "2026-12-10",
-  "genre": "ルアー"
- },
- {
-  "file": "rikushikianchovymissilejr",
-  "name": "陸式アンチョビミサイルJr.",
-  "copy": "ジャッカルのタチウオ用ルアー｜特徴・使い方・シリーズ比較",
-  "img": "rikushikianchovymissilejr.jpg",
-  "date": "2026-12-10",
-  "genre": "ルアー"
- },
- {
-  "file": "rikushikianchovymissile",
-  "name": "陸式アンチョビミサイル",
-  "copy": "ジャッカルのタチウオ用ルアー｜特徴・使い方・シリーズ比較",
-  "img": "rikushikianchovymissile.jpg",
-  "date": "2026-12-10",
-  "genre": "ルアー"
- },
- {
-  "file": "rushdive",
-  "name": "グランバイツ ラッシュダイブ",
-  "copy": "パームスのダイビングペンシル｜特徴・使い方・シリーズ比較",
-  "img": "rushdive.jpg",
-  "date": "2026-12-10",
-  "genre": "ルアー"
- },
- {
-  "file": "bottomslow",
-  "name": "ボトムスロー",
-  "copy": "スミスのメタルジグ｜特徴・使い方・シリーズ比較",
-  "img": "bottomslow.png",
-  "date": "2026-12-10",
-  "genre": "ルアー"
  },
  {
   "file": "exthreadpe",
