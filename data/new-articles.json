@@ -1,5 +1,13 @@
 [
  {
+  "file": "2027-new-lure",
+  "name": "2027年新作ルアーまとめ",
+  "copy": "新作ルアーまとめ メーカー別一覧（随時更新）",
+  "img": "switchhitterslim.jpg",
+  "date": "2026-12-11",
+  "genre": "その他"
+ },
+ {
   "file": "monsterslider160f",
   "name": "モアザン モンスタースライダー160F",
   "copy": "ダイワのビッグペンシル｜特徴・使い方・シリーズ比較",
@@ -60,14 +68,6 @@
   "name": "ボトムスロー",
   "copy": "スミスのメタルジグ｜特徴・使い方・シリーズ比較",
   "img": "bottomslow.png",
-  "date": "2026-12-10",
-  "genre": "ルアー"
- },
- {
-  "file": "cbnagamasa",
-  "name": "CB.ナガマサ",
-  "copy": "スミスのメタルジグ｜特徴・使い方・シリーズ比較",
-  "img": "cbnagamasa.jpg",
   "date": "2026-12-10",
   "genre": "ルアー"
  },
@@ -133,14 +133,6 @@
   "copy": "3Dプリンターでルアーを自作するのに必要なもの｜設計ソフト・プリンター・フィラメント・ワイヤー・ウエイトの選び方",
   "img": "3dprinter-lure.jpg",
   "date": "2026-11-22",
-  "genre": "その他"
- },
- {
-  "file": "transcendence",
-  "name": "TRANSCENDENCE（トランスセンデンス）「Pack rod is not a compromise.」全ロッドがパックロッドのブランド",
-  "copy": "全ロッドがパックロッドのブランドの特徴と人気ロッド（プルクラ・レイトブルーミングス・エンピナード）",
-  "img": "maker_transcendence.jpg",
-  "date": "2026-11-14",
   "genre": "その他"
  }
 ]
