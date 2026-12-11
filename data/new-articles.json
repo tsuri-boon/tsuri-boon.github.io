@@ -1,5 +1,21 @@
 [
  {
+  "file": "monsterslider160f",
+  "name": "モアザン モンスタースライダー160F",
+  "copy": "ダイワのビッグペンシル｜特徴・使い方・シリーズ比較",
+  "img": "monsterslider160f.jpg",
+  "date": "2026-12-11",
+  "genre": "ルアー"
+ },
+ {
+  "file": "ukbigbait160f",
+  "name": "UKビッグベイト160F",
+  "copy": "マルジンのダイビングペンシル｜特徴・使い方・似ているルアー比較",
+  "img": "ukbigbait160f.jpg",
+  "date": "2026-12-11",
+  "genre": "ルアー"
+ },
+ {
   "file": "ailemagnettgdarter",
   "name": "アイルマグネットTGダーター",
   "copy": "デュエルのダーター｜特徴・使い方・シリーズ比較",
@@ -52,22 +68,6 @@
   "name": "CB.ナガマサ",
   "copy": "スミスのメタルジグ｜特徴・使い方・シリーズ比較",
   "img": "cbnagamasa.jpg",
-  "date": "2026-12-10",
-  "genre": "ルアー"
- },
- {
-  "file": "cocon68slight",
-  "name": "ココン68Sライト",
-  "copy": "GOTO9のシンキングペンシル｜特徴・使い方・シリーズ比較",
-  "img": "cocon68slight.jpg",
-  "date": "2026-12-10",
-  "genre": "ルアー"
- },
- {
-  "file": "essnal",
-  "name": "エスナル",
-  "copy": "ブルーブルーのメタルジグ｜特徴・使い方・シリーズ比較",
-  "img": "essnal.jpg",
   "date": "2026-12-10",
   "genre": "ルアー"
  },
