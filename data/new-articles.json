@@ -1,5 +1,29 @@
 [
  {
+  "file": "ailemagnettgdarter",
+  "name": "アイルマグネットTGダーター",
+  "copy": "デュエルのダーター｜特徴・使い方・シリーズ比較",
+  "img": "ailemagnettgdarter.jpg",
+  "date": "2026-12-10",
+  "genre": "ルアー"
+ },
+ {
+  "file": "ninjari",
+  "name": "ニンジャリ",
+  "copy": "ブルーブルーのワインド用ワーム・ジグヘッド｜特徴・使い方・シリーズ比較",
+  "img": "ninjari.jpg",
+  "date": "2026-12-10",
+  "genre": "ルアー"
+ },
+ {
+  "file": "rikushikianchovymissilejr",
+  "name": "陸式アンチョビミサイルJr.",
+  "copy": "ジャッカルのタチウオ用ルアー｜特徴・使い方・シリーズ比較",
+  "img": "rikushikianchovymissilejr.jpg",
+  "date": "2026-12-10",
+  "genre": "ルアー"
+ },
+ {
   "file": "rikushikianchovymissile",
   "name": "陸式アンチョビミサイル",
   "copy": "ジャッカルのタチウオ用ルアー｜特徴・使い方・シリーズ比較",
@@ -44,30 +68,6 @@
   "name": "エスナル",
   "copy": "ブルーブルーのメタルジグ｜特徴・使い方・シリーズ比較",
   "img": "essnal.jpg",
-  "date": "2026-12-10",
-  "genre": "ルアー"
- },
- {
-  "file": "honeytrap70skarutora",
-  "name": "ハニートラップ70S カルトラ",
-  "copy": "imaのシンキングペンシル｜特徴・使い方・シリーズ比較",
-  "img": "honeytrap70skarutora.png",
-  "date": "2026-12-10",
-  "genre": "ルアー"
- },
- {
-  "file": "metaldragon",
-  "name": "メタルドラゴン",
-  "copy": "メジャークラフトのメタルジグ｜特徴・使い方・シリーズ比較",
-  "img": "metaldragon.png",
-  "date": "2026-12-10",
-  "genre": "ルアー"
- },
- {
-  "file": "rollingbait66",
-  "name": "ローリングベイト66",
-  "copy": "タックルハウスのシンキングペンシル｜特徴・使い方・シリーズ比較",
-  "img": "rollingbait66.jpg",
   "date": "2026-12-10",
   "genre": "ルアー"
  },
