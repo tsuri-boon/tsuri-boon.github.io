@@ -1,5 +1,21 @@
 [
  {
+  "file": "fukubukuro-2027",
+  "name": "2027年 釣具メーカーの福袋まとめ",
+  "copy": "釣具メーカーの福袋まとめ｜メガバス・レインズ・バスデイ・パームスの中身と価格",
+  "img": "fukubukuro-2027.jpg",
+  "date": "2026-12-11",
+  "genre": "その他"
+ },
+ {
+  "file": "tsurifes2027",
+  "name": "釣りフェス2027 注目の新作ルアーまとめ",
+  "copy": "注目の新作ルアーまとめ｜先行販売・限定品・発表モデル",
+  "img": "ultraslalom120s.jpg",
+  "date": "2026-12-11",
+  "genre": "その他"
+ },
+ {
   "file": "emeraldas-dropperegi",
   "name": "エメラルダス ドロッパーエギ",
   "copy": "ダイワのイカメタル用エギ｜特徴・使い方・シリーズ比較",
@@ -43,7 +59,7 @@
   "file": "lanza90f",
   "name": "エクスセンス ランザ90F ジェットブースト",
   "copy": "シマノのバチ抜け用フローティングペンシル｜特徴・使い方・シリーズ比較",
-  "img": "tsuriboon_logo7.png",
+  "img": "lanza90f.png",
   "date": "2026-12-11",
   "genre": "ルアー"
  },
@@ -52,22 +68,6 @@
   "name": "リトルダイナー ポワレ",
   "copy": "パームスのエリアトラウト用トップウォーター｜特徴・使い方・似ているルアー比較",
   "img": "littledinerpowale.jpg",
-  "date": "2026-12-11",
-  "genre": "ルアー"
- },
- {
-  "file": "silvercreekminnow",
-  "name": "シルバークリーク ミノー",
-  "copy": "ダイワのトラウトミノー｜特徴・使い方・シリーズ比較",
-  "img": "silvercreekminnow.jpg",
-  "date": "2026-12-11",
-  "genre": "ルアー"
- },
- {
-  "file": "switchhitterslim",
-  "name": "モアザン スイッチヒッタースリム",
-  "copy": "ダイワのシンキングペンシル｜特徴・使い方・シリーズ比較",
-  "img": "switchhitterslim.jpg",
   "date": "2026-12-11",
   "genre": "ルアー"
  },
@@ -120,27 +120,11 @@
   "genre": "アクセサリー"
  },
  {
-  "file": "egi-jushinidou",
-  "name": "重心移動エギおすすめ9選",
-  "copy": "重心移動エギおすすめ9選｜飛距離を比較・遠投のコツも解説",
-  "img": "egi-jushinidou_magq.jpg",
-  "date": "2026-11-27",
-  "genre": "その他"
- },
- {
   "file": "kossorirodset",
   "name": "こっそりロッドセット",
   "copy": "DODのコンパクトロッドセット｜特徴・スペック",
   "img": "kossorirodset.png",
   "date": "2026-11-25",
   "genre": "ロッド"
- },
- {
-  "file": "3dprinter-lure",
-  "name": "3Dプリンターでルアーを自作するのに必要なもの",
-  "copy": "3Dプリンターでルアーを自作するのに必要なもの｜設計ソフト・プリンター・フィラメント・ワイヤー・ウエイトの選び方",
-  "img": "3dprinter-lure.jpg",
-  "date": "2026-11-22",
-  "genre": "その他"
  }
 ]
