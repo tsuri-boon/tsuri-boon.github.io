@@ -1,5 +1,29 @@
 [
  {
+  "file": "dogmaxsw",
+  "name": "ドッグマックスSW",
+  "copy": "メガバスのペンシルベイト｜特徴・使い方・似ているルアー比較",
+  "img": "dogmaxsw.jpg",
+  "date": "2026-12-12",
+  "genre": "ルアー"
+ },
+ {
+  "file": "ebintail",
+  "name": "スモーキー エビンテール 1.3インチ",
+  "copy": "スミスのメバル用ワーム｜特徴・使い方・似ているルアー比較",
+  "img": "ebintail.jpg",
+  "date": "2026-12-12",
+  "genre": "ルアー"
+ },
+ {
+  "file": "makiflat155f",
+  "name": "ラフトレイル マキフラット155F",
+  "copy": "DUOのビッグベイト｜特徴・使い方・似ているルアー比較",
+  "img": "makiflat155f.jpg",
+  "date": "2026-12-12",
+  "genre": "ルアー"
+ },
+ {
   "file": "lanza120f",
   "name": "エクスセンス ランザ120F ジェットブースト",
   "copy": "シマノのバチ抜け用フローティングペンシル｜特徴・使い方・シリーズ比較",
@@ -46,30 +70,6 @@
   "img": "fukubukuro-2027.jpg",
   "date": "2026-12-11",
   "genre": "その他"
- },
- {
-  "file": "tsurifes2027",
-  "name": "釣りフェス2027 注目の新作ルアーまとめ",
-  "copy": "注目の新作ルアーまとめ｜先行販売・限定品・発表モデル",
-  "img": "ultraslalom120s.jpg",
-  "date": "2026-12-11",
-  "genre": "その他"
- },
- {
-  "file": "emeraldas-dropperegi",
-  "name": "エメラルダス ドロッパーエギ",
-  "copy": "ダイワのイカメタル用エギ｜特徴・使い方・シリーズ比較",
-  "img": "emeraldas-dropperegi.jpg",
-  "date": "2026-12-11",
-  "genre": "ルアー"
- },
- {
-  "file": "emeraldas-droppersoft",
-  "name": "エメラルダス ドロッパーソフト",
-  "copy": "ダイワのイカメタル用ドロッパー｜特徴・使い方・似ているルアー比較",
-  "img": "emeraldas-droppersoft.jpg",
-  "date": "2026-12-11",
-  "genre": "ルアー"
  },
  {
   "file": "exthreadpe",
