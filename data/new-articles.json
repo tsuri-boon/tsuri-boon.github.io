@@ -1,5 +1,21 @@
 [
  {
+  "file": "lanza120f",
+  "name": "エクスセンス ランザ120F ジェットブースト",
+  "copy": "シマノのバチ抜け用フローティングペンシル｜特徴・使い方・シリーズ比較",
+  "img": "lanza120f.png",
+  "date": "2026-12-12",
+  "genre": "ルアー"
+ },
+ {
+  "file": "staggeringswimmer",
+  "name": "エクスセンス スタッガリングスイマー 100S/125S ジェットブースト",
+  "copy": "シマノのシンキングペンシル｜特徴・使い方・シリーズ比較",
+  "img": "staggeringswimmer.png",
+  "date": "2026-12-12",
+  "genre": "ルアー"
+ },
+ {
   "file": "fukubukuro-bassday-2027",
   "name": "バスデイの福袋2027",
   "copy": "バスデイの福袋｜中身・価格（ログサーフ144F・ハーデス127Fなどソルトプラグ5点）",
@@ -52,22 +68,6 @@
   "name": "エメラルダス ドロッパーソフト",
   "copy": "ダイワのイカメタル用ドロッパー｜特徴・使い方・似ているルアー比較",
   "img": "emeraldas-droppersoft.jpg",
-  "date": "2026-12-11",
-  "genre": "ルアー"
- },
- {
-  "file": "emeraldas-ikametaldropperjoint",
-  "name": "エメラルダス イカメタルドロッパー ジョイント",
-  "copy": "ダイワのイカメタル用エギ｜特徴・使い方・シリーズ比較",
-  "img": "emeraldas-ikametaldropperjoint.jpg",
-  "date": "2026-12-11",
-  "genre": "ルアー"
- },
- {
-  "file": "emeraldas-metalsutte",
-  "name": "エメラルダス メタルスッテ",
-  "copy": "ダイワのイカメタル用スッテ｜特徴・使い方・シリーズ比較",
-  "img": "emeraldas-metalsutte.jpg",
   "date": "2026-12-11",
   "genre": "ルアー"
  },
