@@ -1,5 +1,29 @@
 [
  {
+  "file": "aldente70s",
+  "name": "アルデンテ70S",
+  "copy": "imaのバチ抜け用シンキングペンシル｜特徴・使い方・シリーズ比較",
+  "img": "aldente70s.jpg",
+  "date": "2026-12-14",
+  "genre": "ルアー"
+ },
+ {
+  "file": "bottomnuts",
+  "name": "ボトムナッツ",
+  "copy": "O.S.Pのエリアトラウト用ボトムミノー｜特徴・使い方・似ているルアー比較",
+  "img": "bottomnuts.jpg",
+  "date": "2026-12-14",
+  "genre": "ルアー"
+ },
+ {
+  "file": "mononofu50f",
+  "name": "もののふ50F",
+  "copy": "バスデイの渓流ミノー｜特徴・使い方・シリーズ比較",
+  "img": "mononofu50f.jpg",
+  "date": "2026-12-14",
+  "genre": "ルアー"
+ },
+ {
   "file": "buzzjet",
   "name": "バズジェット",
   "copy": "デプスのノイジープラグ｜特徴・使い方・シリーズ比較",
@@ -54,22 +78,6 @@
   "img": "vynx_dig.jpg",
   "date": "2026-12-13",
   "genre": "その他"
- },
- {
-  "file": "dogmaxsw",
-  "name": "ドッグマックスSW",
-  "copy": "メガバスのペンシルベイト｜特徴・使い方・似ているルアー比較",
-  "img": "dogmaxsw.jpg",
-  "date": "2026-12-12",
-  "genre": "ルアー"
- },
- {
-  "file": "ebintail",
-  "name": "スモーキー エビンテール 1.3インチ",
-  "copy": "スミスのメバル用ワーム｜特徴・使い方・似ているルアー比較",
-  "img": "ebintail.jpg",
-  "date": "2026-12-12",
-  "genre": "ルアー"
  },
  {
   "file": "fukubukuro-bassday-2027",
