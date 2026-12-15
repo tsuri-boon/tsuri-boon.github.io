@@ -1,5 +1,29 @@
 [
  {
+  "file": "monsterlimited90mdf",
+  "name": "モンスターリミテッド 90MDF",
+  "copy": "シマノの本流ミノー｜特徴・使い方・似ているルアー比較",
+  "img": "monsterlimited90mdf.jpg",
+  "date": "2026-12-15",
+  "genre": "ルアー"
+ },
+ {
+  "file": "orgalipless43",
+  "name": "オルガリップレス43",
+  "copy": "タックルハウスのメバル用プラグ｜特徴・使い方・シリーズ比較",
+  "img": "orgalipless43.jpg",
+  "date": "2026-12-15",
+  "genre": "ルアー"
+ },
+ {
+  "file": "swarm58s",
+  "name": "スウォーム58S",
+  "copy": "GOTO9のシンキングペンシル｜特徴・使い方・シリーズ比較",
+  "img": "swarm58s.jpg",
+  "date": "2026-12-15",
+  "genre": "ルアー"
+ },
+ {
   "file": "aldente70s",
   "name": "アルデンテ70S",
   "copy": "imaのバチ抜け用シンキングペンシル｜特徴・使い方・シリーズ比較",
@@ -44,30 +68,6 @@
   "name": "サーキットバイブ",
   "copy": "デプスのメタルバイブレーション｜特徴・使い方・シリーズ比較",
   "img": "circuitvib.jpg",
-  "date": "2026-12-13",
-  "genre": "ルアー"
- },
- {
-  "file": "circuitvibtrout",
-  "name": "サーキットバイブ トラウトモデル",
-  "copy": "デプスのエリアトラウト用メタルバイブ｜特徴・使い方・シリーズ比較",
-  "img": "circuitvibtrout.jpg",
-  "date": "2026-12-13",
-  "genre": "ルアー"
- },
- {
-  "file": "focussway",
-  "name": "スウェイ1.7g",
-  "copy": "FOCUSのエリアトラウト用スプーン｜特徴・使い方・似ているルアー比較",
-  "img": "focussway.jpg",
-  "date": "2026-12-13",
-  "genre": "ルアー"
- },
- {
-  "file": "fuwah33sds",
-  "name": "FCTワウ33SDS -ふわう-",
-  "copy": "ジャストエースのエリアトラウト用クランクベイト｜特徴・使い方・シリーズ比較",
-  "img": "fuwah33sds.jpg",
   "date": "2026-12-13",
   "genre": "ルアー"
  },
