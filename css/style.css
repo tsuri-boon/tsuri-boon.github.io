@@ -2209,3 +2209,35 @@ main table td {
     }
   }
 }
+
+/* こんな人におすすめ（下のアフィリンクの上に置く小さな囲み） */
+.recommend-box {
+  margin: 1.5em 0 1em;
+  padding: 14px 18px;
+  background: #f3f8ff;
+  border: 2px solid #1a4a7a;
+  border-radius: 10px;
+}
+.recommend-box__title {
+  margin: 0 0 8px;
+  font-weight: 700;
+  color: #1a4a7a;
+}
+.recommend-box ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.recommend-box li {
+  position: relative;
+  margin: 6px 0;
+  padding-left: 1.6em;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.recommend-box li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #e85a8a;
+}
