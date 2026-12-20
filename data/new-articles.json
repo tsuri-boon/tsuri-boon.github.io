@@ -1,5 +1,21 @@
 [
  {
+  "file": "hadaratrap",
+  "name": "ハダラトラップ",
+  "copy": "メガバスのトリックベイト｜特徴・使い方・シリーズ比較",
+  "img": "hadaratrap.jpg",
+  "date": "2026-12-20",
+  "genre": "ルアー"
+ },
+ {
+  "file": "hadaravib",
+  "name": "ハダラバイブ",
+  "copy": "メガバスのビッグバイブレーション｜特徴・使い方・似ているルアー比較",
+  "img": "hadaravib.jpg",
+  "date": "2026-12-20",
+  "genre": "ルアー"
+ },
+ {
   "file": "buttobikun95s",
   "name": "ぶっ飛び君95S",
   "copy": "ジャンプライズのシンキングペンシル｜特徴・使い方・似ているルアー比較",
@@ -52,22 +68,6 @@
   "name": "餌木匠 勇美 浅攻3.5号",
   "copy": "プログレのエギ｜特徴・使い方・シリーズ比較",
   "img": "isamisenko35.jpg",
-  "date": "2026-12-18",
-  "genre": "ルアー"
- },
- {
-  "file": "izumodeathfall25",
-  "name": "出雲デスフォール2.5号",
-  "copy": "ヴァンガードジャパンのオモリグ用エギ｜特徴・使い方・似ているルアー比較",
-  "img": "izumodeathfall25.jpg",
-  "date": "2026-12-18",
-  "genre": "ルアー"
- },
- {
-  "file": "lakshmi55areaf",
-  "name": "ラクシュミ55 AREA F",
-  "copy": "O.S.Pのトラウトミノー｜特徴・使い方・似ているルアー比較",
-  "img": "lakshmi55areaf.jpg",
   "date": "2026-12-18",
   "genre": "ルアー"
  },
