@@ -1,75 +1,83 @@
 [
  {
+  "file": "amesirasu55",
+  "name": "海太郎 アメシラス55",
+  "copy": "イッセイのシンキングペンシル｜特徴・使い方・シリーズ比較",
+  "img": "amesirasu55.jpg",
+  "date": "2026-12-21",
+  "genre": "ルアー"
+ },
+ {
+  "file": "amesirasu80",
+  "name": "海太郎 アメシラス80",
+  "copy": "イッセイのシンキングペンシル｜特徴・使い方・シリーズ比較",
+  "img": "amesirasu80.jpg",
+  "date": "2026-12-21",
+  "genre": "ルアー"
+ },
+ {
+  "file": "chibiflat50f",
+  "name": "テトラワークス チビフラット50",
+  "copy": "DUOのダイビングペンシル｜特徴・使い方・シリーズ比較",
+  "img": "chibiflat50f.jpg",
+  "date": "2026-12-21",
+  "genre": "ルアー"
+ },
+ {
+  "file": "emeraldasdartlctypes",
+  "name": "エメラルダス ダートLC TypeS",
+  "copy": "ダイワのエギ｜特徴・使い方・似ているルアー比較",
+  "img": "emeraldasdartlctypes.jpg",
+  "date": "2026-12-21",
+  "genre": "ルアー"
+ },
+ {
+  "file": "kattobibou130heavy",
+  "name": "かっ飛び棒130HEAVY",
+  "copy": "ジャンプライズのシンキングペンシル｜特徴・使い方・似ているルアー比較",
+  "img": "kattobibou130heavy.jpg",
+  "date": "2026-12-21",
+  "genre": "ルアー"
+ },
+ {
+  "file": "kitokito75",
+  "name": "キトキト75",
+  "copy": "ノーザンライツのイカ型ルアー｜特徴・使い方・シリーズ比較",
+  "img": "kitokito75.jpg",
+  "date": "2026-12-21",
+  "genre": "ルアー"
+ },
+ {
+  "file": "shirasuminnowsolid",
+  "name": "シラスミノー ソリッド",
+  "copy": "スミスのアクリルソリッドミノー｜特徴・使い方・似ているルアー比較",
+  "img": "shirasuminnowsolid.jpg",
+  "date": "2026-12-21",
+  "genre": "ルアー"
+ },
+ {
+  "file": "yarukiba78",
+  "name": "ヤルキスティック ヤルキバ78",
+  "copy": "邪道のシンキングペンシル｜特徴・使い方・シリーズ比較",
+  "img": "yarukiba78.jpg",
+  "date": "2026-12-21",
+  "genre": "ルアー"
+ },
+ {
+  "file": "yarukinashistick93",
+  "name": "ヤルキナシスティック93",
+  "copy": "邪道のシンキングペンシル｜特徴・使い方・シリーズ比較",
+  "img": "yarukinashistick93.jpg",
+  "date": "2026-12-21",
+  "genre": "ルアー"
+ },
+ {
   "file": "mebiusedge",
   "name": "メビウスエッジ",
   "copy": "ヤマガブランクスのエギングロッド｜特徴・スペック・シリーズ比較",
   "img": "mebiusedge.jpg",
   "date": "2026-12-20",
   "genre": "ロッド"
- },
- {
-  "file": "hadaratrap",
-  "name": "ハダラトラップ",
-  "copy": "メガバスのトリックベイト｜特徴・使い方・シリーズ比較",
-  "img": "hadaratrap.jpg",
-  "date": "2026-12-20",
-  "genre": "ルアー"
- },
- {
-  "file": "hadaravib",
-  "name": "ハダラバイブ",
-  "copy": "メガバスのビッグバイブレーション｜特徴・使い方・似ているルアー比較",
-  "img": "hadaravib.jpg",
-  "date": "2026-12-20",
-  "genre": "ルアー"
- },
- {
-  "file": "buttobikun95s",
-  "name": "ぶっ飛び君95S",
-  "copy": "ジャンプライズのシンキングペンシル｜特徴・使い方・似ているルアー比較",
-  "img": "buttobikun95s.jpg",
-  "date": "2026-12-20",
-  "genre": "ルアー"
- },
- {
-  "file": "hardcoreheavyminnow",
-  "name": "ハードコア ヘビーミノー（S）",
-  "copy": "デュエルのヘビーシンキングミノー｜特徴・使い方・シリーズ比較",
-  "img": "hardcoreheavyminnow.jpg",
-  "date": "2026-12-20",
-  "genre": "ルアー"
- },
- {
-  "file": "monstershot95s",
-  "name": "モンスターショット95S",
-  "copy": "デュエルのヘビーシンキングペンシル｜特徴・使い方・シリーズ比較",
-  "img": "monstershot95s.jpg",
-  "date": "2026-12-20",
-  "genre": "ルアー"
- },
- {
-  "file": "athlete45llmebaru",
-  "name": "アスリート45LL メバルチューン",
-  "copy": "ジャクソンのメバル用プラグ｜特徴・使い方・シリーズ比較",
-  "img": "athlete45llmebaru.jpg",
-  "date": "2026-12-19",
-  "genre": "ルアー"
- },
- {
-  "file": "risingminnow87st",
-  "name": "ライジングミノー87ST",
-  "copy": "タックルハウスのシンキングミノー｜特徴・使い方・シリーズ比較",
-  "img": "risingminnow87st.jpg",
-  "date": "2026-12-19",
-  "genre": "ルアー"
- },
- {
-  "file": "tiprunner",
-  "name": "ティップランナー",
-  "copy": "クレイジーオーシャンのティップランエギ｜特徴・使い方・シリーズ比較",
-  "img": "tiprunner.jpg",
-  "date": "2026-12-19",
-  "genre": "ルアー"
  },
  {
   "file": "vynx",
