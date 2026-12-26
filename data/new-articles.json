@@ -1,5 +1,13 @@
 [
  {
+  "file": "flagtrapblade",
+  "name": "フラッグトラップブレード",
+  "copy": "ジャッカルのブレードジグ｜特徴・使い方・シリーズ比較",
+  "img": "flagtrapblade.jpg",
+  "date": "2026-12-27",
+  "genre": "ルアー"
+ },
+ {
   "file": "choispin",
   "name": "チョイスピン",
   "copy": "SenseS（三宅商店）のブレードジグ｜特徴・使い方・似ているルアー比較",
@@ -60,14 +68,6 @@
   "name": "シラスミノー ソリッド",
   "copy": "スミスのアクリルソリッドミノー｜特徴・使い方・似ているルアー比較",
   "img": "shirasuminnowsolid.jpg",
-  "date": "2026-12-21",
-  "genre": "ルアー"
- },
- {
-  "file": "yarukiba78",
-  "name": "ヤルキスティック ヤルキバ78",
-  "copy": "邪道のシンキングペンシル｜特徴・使い方・シリーズ比較",
-  "img": "yarukiba78.jpg",
   "date": "2026-12-21",
   "genre": "ルアー"
  },
