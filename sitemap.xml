@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://tsuriboon.com/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -653,6 +653,11 @@
   <url>
     <loc>https://tsuriboon.com/article/choetsu.html</loc>
     <lastmod>2026-11-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tsuriboon.com/article/choispin.html</loc>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2432,7 +2437,7 @@
   </url>
   <url>
     <loc>https://tsuriboon.com/article/pboyblade.html</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -3557,7 +3562,7 @@
   </url>
   <url>
     <loc>https://tsuriboon.com/lure-zukan.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
