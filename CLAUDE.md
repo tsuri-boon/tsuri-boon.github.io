@@ -245,7 +245,7 @@ Claude Code は**該当箇所にプレースホルダーのコメントだけ残
 - **全ページのフッター（`footer-nav`）に「サイトマップ」リンクを置く。** 記事テンプレート（`article/lure_template.html`）には入っているので、新しいページを作るときも消さないこと（`article/` 内は `../sitemap.html`、トップ階層は `sitemap.html`）。
 - テスト用・テンプレートなど載せたくないページは、`tools/make-sitemap.js` の `EXCLUDE` に追加する。
 - Search Console にはサイトマップ（`https://tsuriboon.com/sitemap.xml`。ドメインプロパティ sc-domain:tsuriboon.com）を登録済みの前提。記事ごとの「インデックス登録をリクエスト」は手動作業なので、Claude Code は行わない。
-- `robots.txt` はリポジトリ直下に置いてある（全ページ許可＋`Sitemap:` 行のみ）。検索結果から外したいページは `robots.txt` で `Disallow` せず、そのページの `<head>` に `<meta name="robots" content="noindex">` を入れる（`sitemap.xml` の `EXCLUDE` にも追加）。記事テンプレート（`article/lure_template.html`）には `noindex` を入れない（コピーした記事に写るため）。
+- `robots.txt` はリポジトリ直下に置いてある（全ページ許可＋`Sitemap:` 行のみ）。検索結果から外したいページは `robots.txt` で `Disallow` せず、そのページの `<head>` に `<meta name="robots" content="noindex">` を入れる（記事は既存の `content="index, follow, max-image-preview:large"` の `index` を `noindex` に変える。noindex のページは `tools/make-sitemap.js` が sitemap.xml・sitemap.txt から自動で外すので、`EXCLUDE` への追加は不要。sitemap.html には残る）。記事テンプレート（`article/lure_template.html`）には `noindex` を入れない（コピーした記事に写るため）。
 
 ---
 

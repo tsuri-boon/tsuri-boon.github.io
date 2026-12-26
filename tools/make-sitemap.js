@@ -4,7 +4,7 @@
 //   - sitemap.html は、ルアー記事を lure-zukan.html の魚種ごとに、メーカー記事を maker-zukan.html のリンクから分け、
 //     残りの記事を「まとめ・ガイド記事」にする
 //   - lastmod は構造化データの dateModified（無ければ datePublished）。どちらも無いページは最終コミット日（未コミットの変更があれば今日）
-//   - 載せたくないページは EXCLUDE に追加する
+//   - 載せたくないページは EXCLUDE に追加する（noindex のページは sitemap.xml・sitemap.txt から自動で外す）
 const fs = require('fs');
 const path = require('path');
 const { execSync } = require('child_process');
@@ -39,11 +39,14 @@ function lastmod(rel) {
 const top = fs.readdirSync(ROOT).filter(f => f.endsWith('.html'));
 const articles = fs.readdirSync(path.join(ROOT, 'article')).filter(f => f.endsWith('.html')).map(f => 'article/' + f);
 const pages = [...top, ...articles].filter(p => !EXCLUDE.has(p));
+// noindex のページは sitemap.xml・sitemap.txt に載せない（sitemap.html には残す）
+const isNoindex = (p) => /<meta\s+name=["']robots["']\s+content=["'][^"']*noindex/i.test(fs.readFileSync(path.join(ROOT, p), 'utf8'));
+const indexPages = pages.filter(p => !isNoindex(p));
 
 const ZUKAN_PAGES = ['lure-zukan.html', 'rod-zukan.html', 'accessory-zukan.html', 'maker-zukan.html', 'lure-gatya.html'];
 const priority = (p) => (p === 'index.html' ? '1.0' : ZUKAN_PAGES.includes(p) ? '0.9' : p.startsWith('article/') ? '0.7' : '0.5');
 
-const urls = pages
+const urls = indexPages
   .sort((a, b) => (a === 'index.html' ? -1 : b === 'index.html' ? 1 : a.localeCompare(b)))
   .map(p => [
     '  <url>',
@@ -62,12 +65,12 @@ const xml = [
 ].join('\n');
 
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), xml);
-console.log(`sitemap.xml を作成しました（${pages.length} ページ）`);
+console.log(`sitemap.xml を作成しました（${indexPages.length} ページ。noindex ${pages.length - indexPages.length} ページは除外）`);
 
 // ---- sitemap.txt（テキスト形式のサイトマップ。1行に1URL、sitemap.xml と同じページ・同じ順番）----
-const txt = pages.map(p => BASE + (p === 'index.html' ? '' : p)).join('\n') + '\n';
+const txt = indexPages.map(p => BASE + (p === 'index.html' ? '' : p)).join('\n') + '\n';
 fs.writeFileSync(path.join(ROOT, 'sitemap.txt'), txt);
-console.log(`sitemap.txt を作成しました（${pages.length} ページ）`);
+console.log(`sitemap.txt を作成しました（${indexPages.length} ページ）`);
 
 // ---- sitemap.html ----
 const read = (rel) => fs.readFileSync(path.join(ROOT, rel), 'utf8');
