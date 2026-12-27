@@ -1,5 +1,29 @@
 [
  {
+  "file": "djerkbait95",
+  "name": "Dジャークベイト 95F・95SP",
+  "copy": "ダイワのジャークベイト｜特徴・使い方・シリーズ比較",
+  "img": "djerkbait95.jpg",
+  "date": "2026-12-27",
+  "genre": "ルアー"
+ },
+ {
+  "file": "kagura88drf",
+  "name": "鬼鱒 神楽 88DRF",
+  "copy": "DUOのトラウトミノー｜特徴・使い方・シリーズ比較",
+  "img": "kagura88drf.jpg",
+  "date": "2026-12-27",
+  "genre": "ルアー"
+ },
+ {
+  "file": "shirasuj55",
+  "name": "月下美人 シラスJ 55SS・55S",
+  "copy": "ダイワのジョイントシンキングペンシル｜特徴・使い方・シリーズ比較",
+  "img": "shirasuj55.jpg",
+  "date": "2026-12-27",
+  "genre": "ルアー"
+ },
+ {
   "file": "flagtrapblade",
   "name": "フラッグトラップブレード",
   "copy": "ジャッカルのブレードジグ｜特徴・使い方・シリーズ比較",
@@ -44,30 +68,6 @@
   "name": "エメラルダス ダートLC TypeS",
   "copy": "ダイワのエギ｜特徴・使い方・似ているルアー比較",
   "img": "emeraldasdartlctypes.jpg",
-  "date": "2026-12-21",
-  "genre": "ルアー"
- },
- {
-  "file": "kattobibou130heavy",
-  "name": "かっ飛び棒130HEAVY",
-  "copy": "ジャンプライズのシンキングペンシル｜特徴・使い方・似ているルアー比較",
-  "img": "kattobibou130heavy.jpg",
-  "date": "2026-12-21",
-  "genre": "ルアー"
- },
- {
-  "file": "kitokito75",
-  "name": "キトキト75",
-  "copy": "ノーザンライツのイカ型ルアー｜特徴・使い方・シリーズ比較",
-  "img": "kitokito75.jpg",
-  "date": "2026-12-21",
-  "genre": "ルアー"
- },
- {
-  "file": "shirasuminnowsolid",
-  "name": "シラスミノー ソリッド",
-  "copy": "スミスのアクリルソリッドミノー｜特徴・使い方・似ているルアー比較",
-  "img": "shirasuminnowsolid.jpg",
   "date": "2026-12-21",
   "genre": "ルアー"
  },
