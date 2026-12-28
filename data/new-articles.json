@@ -1,5 +1,13 @@
 [
  {
+  "file": "zeebach50s",
+  "name": "ジーバッハ50S",
+  "copy": "ギルズのトラウトミノー｜特徴・使い方・シリーズ比較",
+  "img": "zeebach50s.jpg",
+  "date": "2026-12-28",
+  "genre": "ルアー"
+ },
+ {
   "file": "djerkbait95",
   "name": "Dジャークベイト 95F・95SP",
   "copy": "ダイワのジャークベイト｜特徴・使い方・シリーズ比較",
@@ -60,14 +68,6 @@
   "name": "テトラワークス チビフラット50",
   "copy": "DUOのダイビングペンシル｜特徴・使い方・シリーズ比較",
   "img": "chibiflat50f.jpg",
-  "date": "2026-12-21",
-  "genre": "ルアー"
- },
- {
-  "file": "emeraldasdartlctypes",
-  "name": "エメラルダス ダートLC TypeS",
-  "copy": "ダイワのエギ｜特徴・使い方・似ているルアー比較",
-  "img": "emeraldasdartlctypes.jpg",
   "date": "2026-12-21",
   "genre": "ルアー"
  },
