@@ -1,5 +1,29 @@
 [
  {
+  "file": "bigbacker-evib",
+  "name": "ビッグバッカー E-バイブ",
+  "copy": "ジャッカルのメタルバイブ｜特徴・使い方・シリーズ比較",
+  "img": "bigbacker-evib.jpg",
+  "date": "2027-01-01",
+  "genre": "ルアー"
+ },
+ {
+  "file": "naoryrangemd",
+  "name": "ナオリーレンジ マックスディープ",
+  "copy": "ヤマシタのライトエギング用エギ｜特徴・使い方・シリーズ比較",
+  "img": "naoryrangemd.png",
+  "date": "2027-01-01",
+  "genre": "ルアー"
+ },
+ {
+  "file": "steezmegaphose",
+  "name": "スティーズ メガフォーゼ",
+  "copy": "ダイワのワーム｜特徴・使い方・似ているルアー比較",
+  "img": "steezmegaphose.jpg",
+  "date": "2027-01-01",
+  "genre": "ルアー"
+ },
+ {
   "file": "falltenshort",
   "name": "フォルテンショート",
   "copy": "ブルーブルーのメタルジグ｜特徴・使い方・シリーズ比較",
@@ -45,30 +69,6 @@
   "copy": "ジャッカルのブレードジグ｜特徴・使い方・シリーズ比較",
   "img": "flagtrapblade.jpg",
   "date": "2026-12-27",
-  "genre": "ルアー"
- },
- {
-  "file": "choispin",
-  "name": "チョイスピン",
-  "copy": "SenseS（三宅商店）のブレードジグ｜特徴・使い方・似ているルアー比較",
-  "img": "choispin.jpg",
-  "date": "2026-12-27",
-  "genre": "ルアー"
- },
- {
-  "file": "amesirasu55",
-  "name": "海太郎 アメシラス55",
-  "copy": "イッセイのシンキングペンシル｜特徴・使い方・シリーズ比較",
-  "img": "amesirasu55.jpg",
-  "date": "2026-12-21",
-  "genre": "ルアー"
- },
- {
-  "file": "amesirasu80",
-  "name": "海太郎 アメシラス80",
-  "copy": "イッセイのシンキングペンシル｜特徴・使い方・シリーズ比較",
-  "img": "amesirasu80.jpg",
-  "date": "2026-12-21",
   "genre": "ルアー"
  },
  {
