@@ -1,5 +1,13 @@
 [
  {
+  "file": "jan-mar-fish",
+  "name": "1〜3月に釣れる魚特集",
+  "copy": "冬から早春に釣れる魚特集｜メバル・アジ・バチ抜けシーバスなどの狙い方とおすすめルアー",
+  "img": "fishing-calendar-zenkoku.jpg",
+  "date": "2027-01-02",
+  "genre": "その他"
+ },
+ {
   "file": "sabiknife",
   "name": "サビナイフ",
   "copy": "ジー・サカイの釣り用ナイフ｜特徴・使い方・シリーズ比較",
@@ -64,14 +72,6 @@
   "genre": "ルアー"
  },
  {
-  "file": "shirasuj55",
-  "name": "月下美人 シラスJ 55SS・55S",
-  "copy": "ダイワのジョイントシンキングペンシル｜特徴・使い方・シリーズ比較",
-  "img": "shirasuj55.jpg",
-  "date": "2026-12-27",
-  "genre": "ルアー"
- },
- {
   "file": "mebiusedge",
   "name": "メビウスエッジ",
   "copy": "ヤマガブランクスのエギングロッド｜特徴・スペック・シリーズ比較",
@@ -92,14 +92,6 @@
   "name": "バスデイの福袋2027",
   "copy": "バスデイの福袋｜中身・価格（ログサーフ144F・ハーデス127Fなどソルトプラグ5点）",
   "img": "fukubukuro-bassday-2027_logsurf144f.jpg",
-  "date": "2026-12-11",
-  "genre": "その他"
- },
- {
-  "file": "fukubukuro-megabass-2027",
-  "name": "メガバスの福袋2027",
-  "copy": "メガバスの福袋｜中身・価格・予約方法（for BASS・for SALT・ito ENGINEERING）",
-  "img": "fukubukuro-megabass-2027.jpg",
   "date": "2026-12-11",
   "genre": "その他"
  },
